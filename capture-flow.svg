@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 320" role="img" aria-labelledby="title">
+<title id="title">ABC capture — IP cameras, RGB-D and wearable video to Jetson and server storage</title>
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#383a34"/></pattern>
+<style>
+.flow {stroke-dasharray:8 12;animation:stream 1s linear infinite}
+@keyframes stream {to {stroke-dashoffset:-40}}
+@media (prefers-reduced-motion:reduce){.flow{animation:none}}
+</style>
+</defs>
+<rect width="820" height="320" fill="#11110f"/>
+<rect width="820" height="320" fill="url(#grid)"/>
+<g stroke="#a4ba77" stroke-width="4" fill="none">
+<path d="M249 66H289Q307 66 307 84V236Q307 254 289 254H249M249 160H307"/>
+<path class="flow" stroke="#d9ff43" d="M307 160H364M540 160H626"/>
+<path stroke="#d9ff43" d="M350 148l12 12-12 12M612 148l12 12-12 12"/>
+</g>
+<g fill="#20231e" stroke="#565e4d" stroke-width="2">
+<rect x="24" y="32" width="225" height="68" rx="14"/>
+<rect x="24" y="126" width="225" height="68" rx="14"/>
+<rect x="24" y="220" width="225" height="68" rx="14"/>
+<rect x="632" y="85" width="164" height="150" rx="18"/>
+</g>
+<rect x="370" y="85" width="170" height="150" rx="18" fill="#d9ff43"/>
+<g stroke="#a1ffce" stroke-width="4" fill="none" stroke-linejoin="round">
+<path d="M43 54h32v25H43zM75 62l14-8v25l-14-8z"/>
+<rect x="40" y="151" width="50" height="18" rx="8"/><circle cx="51" cy="160" r="2"/><circle cx="79" cy="160" r="2"/>
+<path d="M39 247h52l-6 17H71l-6-10-6 10H45z"/>
+<path d="M688 114h52v18h-52zM688 141h52v18h-52zM696 123h5m-5 27h5"/>
+</g>
+<g stroke="#141711" fill="none" stroke-width="4"><rect x="434" y="115" width="42" height="42" rx="5"/><path d="M444 108v8m11-8v8m11-8v8m-22 40v8m11-8v8m11-8v8m-39-40h8m-8 12h8m-8 12h8m40-24h8m-8 12h8m-8 12h8"/></g>
+<g font-family="Arial,sans-serif" font-weight="bold" font-size="28" fill="#f0eee6">
+<text x="105" y="76">IP × 4</text><text x="105" y="170">D435i</text><text x="105" y="264">Rokid</text>
+<text x="455" y="205" text-anchor="middle" fill="#141711">Jetson</text>
+<text x="714" y="205" text-anchor="middle">Server</text>
+</g></svg>
