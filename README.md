@@ -1,7 +1,7 @@
 <a href="https://odoyoung-vision-studies.dhehdud45678.chatgpt.site/"><img src="./profile-banner.svg" width="100%" alt="오도영 · Oh Doyoung — Computer Vision, Edge AI, Backend"></a>
 
 <p align="center">
-  카메라로 움직임을 읽고, 그 결과를 현장 장비에서 쓰는 소프트웨어를 만듭니다.<br>
+  카메라 영상에서 움직임을 분석하는 AI 모델을 만들고, 현장 장비에 배포합니다.<br>
   <a href="https://odoyoung-vision-studies.dhehdud45678.chatgpt.site/"><b>Portfolio ↗</b></a>　·　<a href="https://dhehdud456.tistory.com/">Blog ↗</a>　·　<a href="https://odoyoung-vision-studies.dhehdud45678.chatgpt.site/profile.html#career">About me ↗</a>
 </p>
 
