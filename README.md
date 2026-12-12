@@ -14,4 +14,4 @@ class Doyoung:
 📹　[ABC 현장 촬영 시스템](https://odoyoung-vision-studies.dhehdud45678.chatgpt.site/capture.html)　다중 카메라 녹화 · 자동 전송<br>
 📱　[SoundScape](https://github.com/ohdoyoung/SoundScape) · [MediBot](https://github.com/2024-SMHRD-KDT-LangIntelligence-1/MediBot)　iOS 및 Flutter 앱 개발
 
-<p><samp><a href="https://odoyoung-vision-studies.dhehdud45678.chatgpt.site/">Portfolio</a>　·　<a href="https://dhehdud456.tistory.com/">Blog</a>　·　<a href="https://odoyoung-vision-studies.dhehdud45678.chatgpt.site/profile.html#career">About me</a></samp></p>
+<p><samp><a href="https://odoyoung-vision-studies.dhehdud45678.chatgpt.site/">Portfolio</a>　·　<a href="https://velog.io/@ohdoyoung/posts">Blog</a>　·　<a href="https://odoyoung-vision-studies.dhehdud45678.chatgpt.site/profile.html#career">About me</a></samp></p>
