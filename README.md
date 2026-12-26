@@ -1,17 +1,23 @@
-<p><img src="./midnight-dog.gif" width="100%" alt="비 오는 밤, 노트북 옆에서 꼬리를 흔드는 강아지"></p>
+<a href="https://ohdoyoung.github.io/"><img src="./pixel.svg" width="100%" alt="Doyoung Oh · AI Solutions Developer — 포트폴리오 열기"></a>
 
-### 안녕하세요, 오도영입니다 👋
+### 오도영 · AI Solutions Developer at DALLGOO
 
-```python
-class Doyoung:
-    role = "AI Solutions Developer @ DALLGOO"
-    focus = ["Computer Vision", "Edge AI", "Backend"]
-```
+카메라가 읽은 움직임을 실시간 피드백으로 바꿉니다.<br>
+동작을 추정하는 모델을 만들고, 엣지 장비에서 C++ 엔진이 한 프레임을 처리하는 시간을 줄입니다.
 
-<p><img height="29" alt="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg">　<img height="29" alt="C++" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg">　<img height="29" alt="OpenCV" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg">　<img height="29" alt="Linux" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg">　<img height="29" alt="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg">　<img height="29" alt="Swift" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg">　<img height="29" alt="Flutter" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg"></p>
+**[포트폴리오 ↗](https://ohdoyoung.github.io/)**　 [기술 노트](https://ohdoyoung.github.io/#notes)　 [Velog](https://velog.io/@ohdoyoung/posts)
 
-🎥　[소생의 달인](https://odoyoung-vision-studies.dhehdud45678.chatgpt.site/sosaeng.html)　가슴압박 판정 모델 · C++20 엔진 이식<br>
-📹　[ABC 현장 촬영 시스템](https://odoyoung-vision-studies.dhehdud45678.chatgpt.site/capture.html)　다중 카메라 녹화 · 자동 전송<br>
-📱　[SoundScape](https://github.com/ohdoyoung/SoundScape) · [MediBot](https://github.com/2024-SMHRD-KDT-LangIntelligence-1/MediBot)　iOS 및 Flutter 앱 개발
+### Selected Projects
 
-<p><samp><a href="https://odoyoung-vision-studies.dhehdud45678.chatgpt.site/">Portfolio</a>　·　<a href="https://velog.io/@ohdoyoung/posts">Blog</a>　·　<a href="https://odoyoung-vision-studies.dhehdud45678.chatgpt.site/profile.html#career">About me</a></samp></p>
+- **[소생의 달인](https://ohdoyoung.github.io/#motion)**　가슴압박 시점과 깊이를 추정하는 `cpr_motion`을 직접 구현했습니다. C++ 엔진의 프레임 처리와 전송을 최적화해 화면 지연 중앙값을 **109.1ms에서 71.1ms**로 줄였습니다.
+- **[OSCE-EYE](https://ohdoyoung.github.io/#edge)**　Jetson과 DGX Spark의 C++ 엔진을 연결하고, 장비 제어용 에이전트와 FastAPI 서버, 실습 결과 대시보드를 개발했습니다.
+- **[ABC 현장 촬영 시스템](https://ohdoyoung.github.io/#capture)**　여러 카메라의 영상과 연속 사진을 같은 시간축에서 재생하고, 필요한 파일만 NAS로 전송하도록 개선했습니다.
+
+### Side Projects
+
+**[MediBot](https://ohdoyoung.github.io/#medibot)**　복약 관리 앱의 UI·UX와 API, 데이터베이스를 담당했습니다.<br>
+**[이면록](https://ohdoyoung.github.io/#ink)**　문양을 그려 이야기를 이어가는 취미 웹 RPG입니다.
+
+---
+
+<img src="./pixel-mark.svg" width="18" alt="">　**[픽셀의 성장 기록](https://ohdoyoung.github.io/#pixel)**　위의 주황색 컴퓨터는 제가 Codex로 작업할수록 자랍니다.
