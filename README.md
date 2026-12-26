@@ -20,4 +20,4 @@
 
 ---
 
-<img src="./pixel-mark.svg" width="18" alt="">　**[픽셀의 성장 기록](https://ohdoyoung.github.io/#pixel)**　위의 주황색 컴퓨터는 제가 Codex로 작업할수록 자랍니다.
+<img src="./pixel-mark.svg" width="18" alt="">　**[픽셀](https://ohdoyoung.github.io/#pixel)**　Codex 사용량에 따라 자라는 제 포트폴리오 마스코트예요.
