@@ -37,13 +37,11 @@
 
 [skills]: https://ohdoyoung.github.io/#skills
 
-### Modeling
+### AI & Machine Learning
 
-**[소생의 달인 · cpr_motion](https://ohdoyoung.github.io/#workflow)**<br>
-`Optical Flow`로 손과 마네킹을 추적해 압박 구간을 찾고, `CNN 앙상블`로 깊이를 추정했습니다.
-
-**[습관 추천 실험](https://ohdoyoung.github.io/#modeling)**<br>
-예시 데이터로 추천 여부를 분류하는 `Random Forest` 모델을 학습하고 `Core ML`로 변환했습니다.
+- **[Computer Vision](https://ohdoyoung.github.io/#modeling)**　Optical Flow · CNN 앙상블 · Feature Fusion · [YOLO Depth 미세조정](https://ohdoyoung.github.io/#modeling-depth)
+- **[Machine Learning](https://ohdoyoung.github.io/#modeling-tcn)**　TCN · ExtraTrees · Random Forest · TF-IDF
+- **[Edge AI & Optimization](https://ohdoyoung.github.io/#modeling-int8)**　INT8 양자화 · ONNX Runtime · [TensorRT · CUDA](https://ohdoyoung.github.io/#modeling-jetson)
 
 ### Selected Projects
 
