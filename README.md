@@ -9,18 +9,41 @@
 
 ### Tech Stack
 
-<a href="https://ohdoyoung.github.io/#skills">
- <picture>
-  <source media="(max-width: 740px)" srcset="./skills/mobile.svg">
-  <img src="./skills/desktop.svg" width="100%" alt="AI · 컴퓨터 비전 — C++20, Python, OpenCV, PyTorch / 백엔드 · DB — Java, Spring Boot, FastAPI, MySQL / 프론트엔드 — JavaScript, TypeScript, React, Vue.js / 모바일 — Swift, Dart, Flutter, Firebase / 엣지 · 인프라 — NVIDIA Jetson, Linux, Docker, GitHub Actions">
- </picture>
-</a>
+<img src="./skills/vision.svg" alt="" width="17" align="absmiddle"> **Vision & Edge**<br>
+[![C++20](./skills/cplusplus.svg)
+![Python](./skills/python.svg)
+![OpenCV](./skills/opencv.svg)
+![PyTorch](./skills/pytorch.svg)
+![NVIDIA Jetson](./skills/nvidia.svg)
+![Linux](./skills/linux.svg)][skills]
+
+<img src="./skills/infra.svg" alt="" width="17" align="absmiddle"> **Backend & Infra**<br>
+[![Java](./skills/java.svg)
+![Spring Boot](./skills/springboot.svg)
+![FastAPI](./skills/fastapi.svg)
+![MySQL](./skills/mysql.svg)
+![GitHub Actions](./skills/githubactions.svg)
+![Docker](./skills/docker.svg)
+![Firebase](./skills/firebase.svg)][skills]
+
+<img src="./skills/client.svg" alt="" width="17" align="absmiddle"> **Web & Mobile**<br>
+[![TypeScript](./skills/typescript.svg)
+![JavaScript](./skills/javascript.svg)
+![React](./skills/react.svg)
+![Vue.js](./skills/vuejs.svg)
+![Swift](./skills/swift.svg)
+![Dart](./skills/dart.svg)
+![Flutter](./skills/flutter.svg)][skills]
+
+[skills]: https://ohdoyoung.github.io/#skills
 
 ### Modeling
 
-- **Optical Flow**　[`cpr_motion`](https://ohdoyoung.github.io/#workflow)에서 손과 마네킹을 추적해 압박을 시작한 순간과 가장 깊이 누른 순간을 찾았습니다.
-- **CNN 앙상블**　움직임과 윤곽 변화를 분석한 여러 CNN의 예측값을 합쳐 가슴압박 깊이를 추정했습니다.
-- **Random Forest**　습관 추천 실험에서는 완료 횟수와 활동 시간을 담은 예시 데이터로 분류 모델을 학습하고 Core ML로 변환했습니다.
+**[소생의 달인 · cpr_motion](https://ohdoyoung.github.io/#workflow)**<br>
+`Optical Flow`로 손과 마네킹을 추적해 압박 구간을 찾고, `CNN 앙상블`로 깊이를 추정했습니다.
+
+**[습관 추천 실험](https://ohdoyoung.github.io/#modeling)**<br>
+예시 데이터로 추천 여부를 분류하는 `Random Forest` 모델을 학습하고 `Core ML`로 변환했습니다.
 
 ### Selected Projects
 
