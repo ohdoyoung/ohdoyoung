@@ -39,13 +39,13 @@
 
 ### AI & Machine Learning
 
-- **[Computer Vision](https://ohdoyoung.github.io/#modeling)**　Optical Flow · CNN 앙상블 · Feature Fusion · [YOLO Depth 미세조정](https://ohdoyoung.github.io/#modeling-depth)
-- **[Machine Learning](https://ohdoyoung.github.io/#modeling-tcn)**　TCN · ExtraTrees · Random Forest · TF-IDF
-- **[Edge AI & Optimization](https://ohdoyoung.github.io/#modeling-int8)**　INT8 양자화 · ONNX Runtime · [TensorRT · CUDA](https://ohdoyoung.github.io/#modeling-jetson)
+- **[Computer Vision](https://ohdoyoung.github.io/#modeling)**　단안 RGB 깊이 예측 · [YOLO Depth 미세조정](https://ohdoyoung.github.io/#modeling-depth)
+- **[Machine Learning](https://ohdoyoung.github.io/#modeling-forest)**　TCN · ExtraTrees · Random Forest · TF-IDF
+- **[Edge AI & Optimization](https://ohdoyoung.github.io/#modeling-pose)**　INT8 양자화 · ONNX Runtime · [TensorRT · CUDA](https://ohdoyoung.github.io/#modeling-jetson)
 
 ### Selected Projects
 
-- **[소생의 달인](https://ohdoyoung.github.io/#motion)**　가슴압박 시점과 깊이를 추정하는 `cpr_motion`을 직접 구현했습니다. C++ 엔진의 프레임 처리와 전송을 최적화해 화면 지연 중앙값을 **109.1ms에서 71.1ms**로 줄였습니다.
+- **[소생의 달인](https://ohdoyoung.github.io/#motion)**　여러 각도에서 촬영한 단안 RGB 영상으로 가슴압박 깊이를 예측하는 모델을 개발했습니다. C++ 엔진의 프레임 처리와 전송을 최적화해 화면 지연 중앙값을 **109.1ms에서 71.1ms**로 줄였습니다.
 - **[OSCE-EYE](https://ohdoyoung.github.io/#edge)**　Jetson과 DGX Spark의 C++ 엔진을 연결하고, 장비 제어용 에이전트와 FastAPI 서버, 실습 결과 대시보드를 개발했습니다.
 - **[ABC 현장 촬영 시스템](https://ohdoyoung.github.io/#capture)**　여러 카메라의 영상과 연속 사진을 같은 시간축에서 재생하고, 필요한 파일만 NAS로 전송하도록 개선했습니다.
 
